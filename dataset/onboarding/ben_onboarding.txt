@@ -1,0 +1,4 @@
+Business hours are Monday to Friday 8AM to 5PM PST.
+All emergency sprinkler calls must transfer immediately.
+If transfer fails after 60 seconds, dispatch must be notified.
+Non-emergency calls should be collected and scheduled next business day.

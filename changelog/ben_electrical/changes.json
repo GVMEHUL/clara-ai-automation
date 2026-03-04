@@ -1,0 +1,46 @@
+{
+    "business_hours": {
+        "change_type": "modified",
+        "old_value": {
+            "days": "",
+            "start": "",
+            "end": "",
+            "timezone": ""
+        },
+        "new_value": {
+            "days": "Monday-Friday",
+            "start": "8:00 AM",
+            "end": "5:00 PM",
+            "timezone": "Not confirmed"
+        }
+    },
+    "call_transfer_rules": {
+        "change_type": "modified",
+        "old_value": {
+            "timeout_seconds": "",
+            "retry_attempts": "",
+            "fallback": ""
+        },
+        "new_value": {
+            "timeout_seconds": 60,
+            "retry_attempts": 1,
+            "fallback": "Notify owner via SMS if transfer fails"
+        }
+    },
+    "integration_constraints": {
+        "change_type": "modified",
+        "old_value": "Jobber CRM integration in progress.",
+        "new_value": "Never auto-create sprinkler jobs in CRM."
+    },
+    "questions_or_unknowns": {
+        "change_type": "modified",
+        "old_value": [
+            "Exact business hours not confirmed in demo",
+            "Transfer timeout not specified",
+            "Office address not mentioned"
+        ],
+        "new_value": [
+            "Office address not mentioned"
+        ]
+    }
+}

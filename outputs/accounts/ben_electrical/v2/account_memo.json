@@ -1,0 +1,40 @@
+{
+    "account_id": "ben_electrical",
+    "company_name": "Ben's Electrical Solutions",
+    "business_hours": {
+        "days": "Monday-Friday",
+        "start": "8:00 AM",
+        "end": "5:00 PM",
+        "timezone": "Not confirmed"
+    },
+    "office_address": "",
+    "services_supported": [
+        "Residential Electrical",
+        "Commercial Electrical",
+        "Service Calls",
+        "Projects"
+    ],
+    "emergency_definition": [
+        "After-hours urgent electrical issues"
+    ],
+    "emergency_routing_rules": {
+        "during_business_hours": "Owner handles emergencies directly",
+        "after_hours": "Owner personally on-call"
+    },
+    "non_emergency_routing_rules": {
+        "collect_details": true,
+        "schedule_followup": "Next business day"
+    },
+    "call_transfer_rules": {
+        "timeout_seconds": 60,
+        "retry_attempts": 1,
+        "fallback": "Notify owner via SMS if transfer fails"
+    },
+    "integration_constraints": "Never auto-create sprinkler jobs in CRM.",
+    "after_hours_flow_summary": "Collect caller info and determine if emergency. If emergency, route to owner.",
+    "office_hours_flow_summary": "Collect name and number, qualify job, schedule via Jobber.",
+    "questions_or_unknowns": [
+        "Office address not mentioned"
+    ],
+    "notes": "Client interested in 3-month trial at $249/month with 500 minutes."
+}
